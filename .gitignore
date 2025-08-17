@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.sln
+*.vcxproj*
+*.user
+
+# Build outputs
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# Temporary files
+*.log
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Unreal specific
+*.uasset
+*.umap
+Content/
+Config/
